@@ -1,0 +1,8 @@
+{
+  "name": "Heat, Temperature, Internal Energy, Thermometric Properties & Temperature Scales Studio",
+  "description": "Interactive physics simulation studio exploring heat vs. temperature vs. internal energy, thermometric properties of matter, and synchronized multi-scale temperature conversions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
